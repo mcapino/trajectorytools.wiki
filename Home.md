@@ -14,8 +14,22 @@ A bundle of Java classes facilitating tasks connected with trajectory planning.
 
 ## How to configure Maven to use Trajectory Tools in your project 
 
+The artifacts are stored in a dedicated publicly-accessible repository. Add this to your pom.xml to tell Maven where it needs to search for the artifacts:
 
-Maven snippet (version 2):
+	<repositories>
+		<repository>
+			<id>atg-repo</id>
+			<name>atg-repo</name>
+			<url>http://jones.felk.cvut.cz/artifactory/repo</url>
+			<snapshots>
+				<updatePolicy>always</updatePolicy>
+			</snapshots>
+			<releases />
+		</repository>
+	</repositories>   
+
+
+Then add this snippet to your `<dependencies>` section in pom.xml:
 
     <dependency>
         <groupId>cz.agents.alite</groupId>
@@ -23,13 +37,6 @@ Maven snippet (version 2):
         <version>2.0-SNAPSHOT</version>
     </dependency>
 
-Maven snippet (version 1, deprecated):
-
-    <dependency>
-        <groupId>cz.agents.alite</groupId>
-        <artifactId>trajectorytools</artifactId>
-        <version>1.0-SNAPSHOT</version>
-    </dependency>
 
 
 
