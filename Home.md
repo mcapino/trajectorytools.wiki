@@ -33,8 +33,8 @@ Then add this snippet to your `<dependencies>` section in pom.xml:
 
     <dependency>
         <groupId>cz.agents.alite</groupId>
-        <artifactId>trajectorytools</artifactId>
-        <version>2.0-SNAPSHOT</version>
+        <artifactId>orca</artifactId>
+        <version>1.0-SNAPSHOT</version>
     </dependency>
 
 
