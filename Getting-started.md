@@ -1,0 +1,2 @@
+## History
+The Alite TrajectoryTools (tt) toolkit is a bundle of classes that have been created as a side-effect of research effort in multi-agent trajectory planning to facilitate the most dubious task such as finding shortest paths, checking collisions between two trajectories, checking collisions between two polygons, visualizing polygonal environments and robots following trajectories and so on.  
