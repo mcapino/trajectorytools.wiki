@@ -11,7 +11,6 @@ A bundle of Java classes facilitating tasks connected with trajectory planning.
  - Visualization components
  - etc.
 
-
 ## How to configure Maven to use Trajectory Tools in your project 
 
 The artifacts are stored in a dedicated publicly-accessible repository. Add this to your pom.xml to tell Maven where it needs to search for the artifacts:
@@ -36,7 +35,4 @@ Then add this snippet to your `<dependencies>` section in pom.xml:
         <artifactId>orca</artifactId>
         <version>1.0-SNAPSHOT</version>
     </dependency>
-
-
-
 
