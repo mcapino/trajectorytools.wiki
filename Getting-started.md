@@ -10,7 +10,7 @@ The TT toolkit contains utility classes that are meant to be used in different c
 * `tt.euclid2i`  -- utility classes relevant for **2-d Euclidean space**, where a point is represented by **pair of integers**
 * `tt.euclidtime3i`   -- utility classes relevant for **space-time with 2 spatial dimensional and one time dimensions**, where a point is represented by **triplet of integers**
 * `tt.util` -- general-purpose support classes
-* `tt.planner` -- general planners, e.g. RRT*
+* `tt.planner` -- general planners, e.g. RRT* implementation
 * `tt.vis` -- general visualization layers for Alite visio
 
 * `org.jgrapht` -- classes applicable to general JGraphT graphs and following JGraphtT conventions, but developed within TT. e.g. A* implementation for JGraphT graphs
