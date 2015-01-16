@@ -13,7 +13,7 @@ The TT toolkit contains utility classes that are meant to be used in different c
 * `tt.planner` -- general planners  
 * `tt.vis` -- general visualization layers for Alite visio
 
-* org.jgrapht -- classes applicable to general JGraphT and following JGraphtT conventions, but developed within TT. e.g. A* implementation for JGraphT graphs
+* `org.jgrapht` -- classes applicable to general JGraphT and following JGraphtT conventions, but developed within TT. e.g. A* implementation for JGraphT graphs
  
 
 
