@@ -3,6 +3,15 @@ The Alite TrajectoryTools (abbreviated as tt or TT) is a Java toolkit (a bundle 
 
 ## Naming conventions and packages
 The TT toolkit contains utility classes that are meant to be used in different context. E.g. a class `Point` may represent a point in Euclidean 2-d space or a point in a space-time. To distinguish different types of concepts according to the context (usually the type of space) in which they are meant to used, we put them to different packages. Sometimes, identically named classes are used within one file (e.g. if you are converting a spatial graph to a space-time graph). To make such mixing easier we use rather unconventional short package names such as `tt.euclid2d` or `tt.euclidtime3i`. The following table summarizes the content of individual packages:
+* tt.continous -- utility classes relevant for arbitrary continuous space 
+* tt.discrete -- utility classes relevant for arbitrary discrete space
+* tt.euclid2d  -- utility classes relevant for 2-d Euclidean space, where a point is represented by two doubles
+* tt.euclid2i  -- utility classes relevant for 2-d Euclidean space, where a point is represented by two integers
+* tt.euclidtime3i   -- utility classes relevant for space-time with 2 spatial dimensional and one time dimensions, where a point is represented by three integers
+* tt.util -- general-purpose support classes
+* tt.planner -- general planners  
+* tt.vis -- general visualization layers for Alite visio
+
 
  
     
