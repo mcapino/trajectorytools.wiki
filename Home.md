@@ -47,8 +47,8 @@ The TT toolkit contains utility classes that are meant to be used in various dif
 #### Notes
 Representing points in 2-d Euclidean space by pairs of doubles (i.e. `euclid2d`) can in some contexts suffer from numerical instability and thus most of the functionality is implemented using `euclid2i` representation that uses pairs of integers.
 
-## Demos
-There are a few demos that illustrate how to combine the individual components in TT:
+## Getting started
+The best way to get started is to examine the demos that illustrate how to combine the individual components of TT:
 
 * `tt.euclid2i.demo.PathfindingDemo` -- Illustrates how to find a shortest path on a graph.
 * `tt.euclidtime3i.demo.PathfindingDemo` --- Illustrates how to find a space-time trajectory avoiding moving obstacles. When the visualization window appears, press 'q'/'a' key to simulate the execution of the trajectory and move forward/backwards in time.
