@@ -1,17 +1,9 @@
 # Trajectory Tools
 
-A bundle of Java classes facilitating tasks connected with trajectory planning. 
+## History
+Alite TrajectoryTools (abbreviated as tt or TT) is a Java toolkit (a bundle of loosely-coupled classes) developed mostly within [Agent Technology Center](http://agents.fel.cvut.cz) as a platform for sharing potentially reusable code between individual members working on different projects involving trajectory planning. Since the continuing development of TT is mostly a side-effect of other work we do, there has never been much effort put in cleaning the API, writing the documentation etc. This document explains the main philosophy of the toolkit and should help you with orientation in the code.  
 
-  In particular trajectory tools contain:
-  
- - A* planner on general graphs 
- - Sampling-based trajectory planning algorithm RRT*
- - Methods for discretizing continuous environments
- - Line-Polygon intersection detectors 
- - Visualization components
- - etc.
-
-## How to configure Maven to use Trajectory Tools in your project 
+## Maven Configuration
 
 The artifacts are stored in a dedicated publicly-accessible repository. Add this to your pom.xml to tell Maven where it needs to search for the artifacts:
 
@@ -34,12 +26,9 @@ Then add this snippet to your `<dependencies>` section in pom.xml:
         <groupId>cz.agents.alite</groupId>
         <artifactId>orca</artifactId>
         <version>1.0-SNAPSHOT</version>
-    </dependency>
+    </dependency>## Naming conventions and packages
 
-## History
-The Alite TrajectoryTools (abbreviated as tt or TT) is a Java toolkit (a bundle of loosely-coupled classes) that has been created as a side-effect of research of a few researches with Agent Technology Center, CTU in Prague. It was meant as a platform for sharing potentially reusable code between us so that we do not have to reimplement the most dubious task such as finding shortest paths, checking collisions between two trajectories, checking collisions between two polygons, visualizing polygonal environments and so on. Since development of TT is not what we are paid for, there has never been much effort put in cleaning the API, writing the documentation etc. On the other hand, we always wanted to keep the code self-explaining and intuitive even when it could be at the expenses of slightly worse performance. This document explains the main philosophy of the toolkit and should help the reader with orientation in the code.  
-
-## Naming conventions and packages
+## Naming Conventions and Packages
 The TT toolkit contains utility classes that are meant to be used in different context. E.g. a class `Point` may represent a point in Euclidean 2-d space or a point in a space-time. To distinguish different types of concepts according to the context (usually the type of space) in which they are meant to be used, we put them to different packages. To make mixing of identically named classes from different packages easier, we use short package names such as `tt.euclid2d` or `tt.euclidtime3i` even though they do not fully respect Java naming conventions. The following table summarizes the content of individual packages:
 
 * `tt.continous` -- utility classes relevant for arbitrary continuous space 
