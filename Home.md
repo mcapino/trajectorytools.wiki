@@ -44,7 +44,7 @@ The TT toolkit contains utility classes that are meant to be used in different c
 * `org.jgrapht` -- classes applicable to general JGraphT graphs and following JGraphtT conventions, but developed within TT. e.g. A* implementation for JGraphT graphs
 
 ### Notes
-Representing points in 2-d Euclidean space can suffer from numerical instability and thus most of the functionality is implemented for integer variants, i.e. `euclid2i` rather than for floating-point double variants, i.e. `euclid2d`)
+Representing points in 2-d Euclidean space can suffer from numerical instability and thus most of the functionality is implemented for integer variants, i.e. `euclid2i`, rather than for floating-point variants, i.e. `euclid2d`)
 
 ## Demos
 There are a few demos that illustrate how to combine the individual components in TT:
