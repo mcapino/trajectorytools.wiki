@@ -52,5 +52,5 @@ The best way to get started is to examine the demos that illustrate how to combi
 
 * `tt.euclid2i.demo.PathfindingDemo` -- Illustrates how to find a shortest path on a graph.
 * `tt.euclidtime3i.demo.PathfindingDemo` --- Illustrates how to find a space-time trajectory avoiding moving obstacles. When the visualization window appears, press 'q'/'a' key to simulate the execution of the trajectory and move forward/backwards in time.
-* `tt.euclidyaw3d.dubins.DubinsDemo` -- Illustrates how to create a Dubbin's curve.
+* `tt.euclidyaw3d.dubins.DubinsDemo` -- Illustrates how to create a Dubin's curve.
 
